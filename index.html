@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional product review - Find out if this product is worth your money. Read our in-depth analysis of features, pros, and cons.">
+    <meta name="author" content="Review Site">
+    <title>Double Rhythm 6 Pcs 15 ML Gel Polish Set Review | Expert Analysis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --primary-hover: #1d4ed8;
+            --success-color: #10b981;
+            --danger-color: #ef4444;
+            --text-dark: #1f2937;
+            --text-gray: #6b7280;
+            --text-light: #9ca3af;
+            --bg-light: #f9fafb;
+            --bg-white: #ffffff;
+            --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Disclaimer Banner */
+        .disclaimer {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border-bottom: 1px solid #f59e0b;
+            padding: 12px 20px;
+            text-align: center;
+            font-size: 0.875rem;
+            color: #92400e;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .disclaimer strong {
+            font-weight: 600;
+        }
+
+        /* Header */
+        header {
+            background: var(--bg-white);
+            border-bottom: 1px solid #e5e7eb;
+            padding: 20px 0;
+            margin-bottom: 40px;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--primary-color);
+        }
+
+        /* Main Content */
+        main {
+            padding-bottom: 60px;
+        }
+
+        /* Review Card */
+        .review-card {
+            background: var(--bg-white);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            overflow: hidden;
+        }
+
+        /* Product Image Section */
+        .product-image-section {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            padding: 40px;
+            text-align: center;
+            position: relative;
+        }
+
+        .carousel-container {
+            position: relative;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .carousel-slide {
+            display: none;
+        }
+
+        .carousel-slide.active {
+            display: block;
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        .carousel-slide img {
+            max-width: 100%;
+            max-height: 400px;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-md);
+        }
+
+        .carousel-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.9);
+            border: none;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            z-index: 10;
+        }
+
+        .carousel-btn:hover {
+            background: white;
+            transform: translateY(-50%) scale(1.1);
+        }
+
+        .carousel-btn.prev {
+            left: 10px;
+        }
+
+        .carousel-btn.next {
+            right: 10px;
+        }
+
+        .carousel-btn svg {
+            width: 24px;
+            height: 24px;
+            color: var(--text-dark);
+        }
+
+        .carousel-dots {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 20px;
+        }
+
+        .carousel-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #cbd5e1;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .carousel-dot.active {
+            background: var(--primary-color);
+            transform: scale(1.2);
+        }
+
+        .product-image {
+            max-width: 100%;
+            max-height: 400px;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-md);
+        }
+
+        /* Product Info Section */
+        .product-info {
+            padding: 40px;
+        }
+
+        .product-category {
+            display: inline-block;
+            background: #dbeafe;
+            color: #1e40af;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 6px 12px;
+            border-radius: 50px;
+            margin-bottom: 16px;
+        }
+
+        .product-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.25rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            line-height: 1.3;
+            margin-bottom: 20px;
+        }
+
+        .product-description {
+            font-size: 1.0625rem;
+            color: var(--text-gray);
+            margin-bottom: 32px;
+            max-width: 700px;
+        }
+
+        /* Pros and Cons */
+        .pros-cons-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+
+        .pros, .cons {
+            padding: 24px;
+            border-radius: var(--radius-md);
+        }
+
+        .pros {
+            background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+            border: 1px solid #a7f3d0;
+        }
+
+        .cons {
+            background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
+            border: 1px solid #fecaca;
+        }
+
+        .pros-cons-title {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        .pros .pros-cons-title {
+            color: #047857;
+        }
+
+        .cons .cons-cons-title {
+            color: #b91c1c;
+        }
+
+        .pros-cons-title svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .pros ul, .cons ul {
+            list-style: none;
+        }
+
+        .pros li, .cons li {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.9375rem;
+            padding: 8px 0;
+            color: var(--text-dark);
+        }
+
+        .pros li::before {
+            content: "✓";
+            color: var(--success-color);
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .cons li::before {
+            content: "✗";
+            color: var(--danger-color);
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        /* CTA Button */
+        .cta-section {
+            text-align: center;
+            padding: 32px;
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            border-top: 1px solid #e2e8f0;
+        }
+
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+            color: white;
+            font-size: 1.125rem;
+            font-weight: 600;
+            text-decoration: none;
+            padding: 18px 40px;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-md), 0 4px 14px 0 rgba(245, 158, 11, 0.4);
+            transition: var(--transition);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg), 0 6px 20px 0 rgba(245, 158, 11, 0.5);
+        }
+
+        .cta-button svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .cta-disclaimer {
+            margin-top: 12px;
+            font-size: 0.8125rem;
+            color: var(--text-light);
+        }
+
+        /* Rating Badge */
+        .rating-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--bg-white);
+            padding: 8px 16px;
+            border-radius: 50px;
+            box-shadow: var(--shadow-sm);
+            margin-bottom: 16px;
+        }
+
+        .rating-score {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .rating-stars {
+            color: #fbbf24;
+            font-size: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--bg-white);
+            border-top: 1px solid #e5e7eb;
+            padding: 24px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        footer p {
+            font-size: 0.875rem;
+            color: var(--text-light);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .product-title {
+                font-size: 1.75rem;
+            }
+
+            .product-image-section {
+                padding: 24px;
+            }
+
+            .product-info {
+                padding: 24px;
+            }
+
+            .pros-cons-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .pros, .cons {
+                padding: 20px;
+            }
+
+            .cta-section {
+                padding: 24px 16px;
+            }
+
+            .cta-button {
+                width: 100%;
+                padding: 16px 24px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 16px;
+            }
+
+            .product-title {
+                font-size: 1.5rem;
+            }
+
+            .product-description {
+                font-size: 1rem;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .review-card {
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        .cta-button {
+            animation: fadeIn 0.6s ease-out 0.2s both;
+        }
+
+        /* Carousel functionality */
+        .carousel-container {
+            position: relative;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .carousel-slide {
+            display: none;
+        }
+
+        .carousel-slide.active {
+            display: block;
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        .carousel-slide img {
+            max-width: 100%;
+            max-height: 400px;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-md);
+        }
+
+        .carousel-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.9);
+            border: none;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            z-index: 10;
+        }
+
+        .carousel-btn:hover {
+            background: white;
+            transform: translateY(-50%) scale(1.1);
+        }
+
+        .carousel-btn.prev {
+            left: 10px;
+        }
+
+        .carousel-btn.next {
+            right: 10px;
+        }
+
+        .carousel-btn svg {
+            width: 24px;
+            height: 24px;
+            color: var(--text-dark);
+        }
+
+        .carousel-dots {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 20px;
+        }
+
+        .carousel-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #cbd5e1;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .carousel-dot.active {
+            background: var(--primary-color);
+            transform: scale(1.2);
+        }
+    </style>
+</head>
+<body>
+    <!-- Affiliate Disclosure -->
+    <div class="disclaimer">
+        <strong>Disclosure:</strong> This page contains affiliate links. We may earn a commission when you buy through links on our site—at no extra cost to you.
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <a href="#" class="logo">Tech<span>Review</span></a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <article class="review-card">
+                <!-- Product Image Carousel -->
+                <div class="product-image-section">
+                    <div class="carousel-container">
+                        <div class="carousel-slide active">
+                            <img 
+                                src="https://m.media-amazon.com/images/I/71KAYzmLImL._SL1500_.jpg" 
+                                alt="Product Image 1"
+                                class="product-image"
+                            >
+                        </div>
+                        <div class="carousel-slide">
+                            <img 
+                                src="https://m.media-amazon.com/images/I/718xOFSdE1L._SL1500_.jpg" 
+                                alt="Product Image 2"
+                                class="product-image"
+                            >
+                        </div>
+                        <div class="carousel-slide">
+                            <img 
+                                src="https://m.media-amazon.com/images/I/71rBZGQd5ZL._SL1500_.jpg" 
+                                alt="Product Image 3"
+                                class="product-image"
+                            >
+                        </div>
+                        <button class="carousel-btn prev" onclick="changeSlide(-1)">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M15 18l-6-6 6-6"/>
+                            </svg>
+                        </button>
+                        <button class="carousel-btn next" onclick="changeSlide(1)">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 18l6-6-6-6"/>
+                            </svg>
+                        </button>
+                        <div class="carousel-dots">
+                            <button class="carousel-dot active" onclick="currentSlide(0)"></button>
+                            <button class="carousel-dot" onclick="currentSlide(1)"></button>
+                            <button class="carousel-dot" onclick="currentSlide(2)"></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Information -->
+                <div class="product-info">
+                                        <span class="product-category">Beauty & Personal Care</span>
+                    
+                    <!-- Rating Badge -->
+                    <div class="rating-badge">
+                        <span class="rating-score">4.5/5</span>
+                        <span class="rating-stars">★★★★☆</span>
+                    </div>
+
+                                        <h1 class="product-title">Double Rhythm 6 Pcs 15 ML Gel Polish Set Same Color Same Bottle Soak Off Gel Polish Kit Nail Art Manicure Salon DIY at Home (Jelly White Mint Green Olive Tea Brown Rose Red-T6-83)</h1>
+                    
+                                        <p class="product-description">
+                        Enhance your nails with the Double Rhythm 6-Piece Gel Polish Set! This complete kit comes with six 15ml bottles of soak-off gel polish in the same vibrant shades, perfect for creating salon-quality manicures at home or for professional use. Featuring jelly-inspired colors — White, Mint Green, Olive, Tea Brown, Rose Red — this set is versatile and stylish, suitable for all occasions. The smooth, long-lasting formula ensures easy application, high shine, and chip-resistant nails.
+                    </p>
+                    <!-- Call to Action -->
+                    <div class="cta-section">
+                        <a 
+                            href="https://amzn.to/46z6qyh" 
+                            target="_blank" 
+                            rel="nofollow sponsored" 
+                            class="cta-button"
+                        >
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <path d="M16 10a4 4 0 0 1-8 0"/>
+                            </svg>
+                            Check Price on Amazon
+                        </a>
+                        <p class="cta-disclaimer">Prices may vary. We may receive a commission on qualifying purchases.</p>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2026 TechReview. All rights reserved. | <a href="#" style="color: var(--primary-color);">Privacy Policy</a> | <a href="#" style="color: var(--primary-color);">Terms of Use</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // Carousel functionality
+        let slideIndex = 0;
+        const slides = document.querySelectorAll('.carousel-slide');
+        const dots = document.querySelectorAll('.carousel-dot');
+        const totalSlides = slides.length;
+
+        function showSlide(n) {
+            slideIndex = n;
+            if (slideIndex >= totalSlides) slideIndex = 0;
+            if (slideIndex < 0) slideIndex = totalSlides - 1;
+            
+            slides.forEach(slide => slide.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+            
+            slides[slideIndex].classList.add('active');
+            dots[slideIndex].classList.add('active');
+        }
+
+        function changeSlide(n) {
+            showSlide(slideIndex + n);
+        }
+
+        function currentSlide(n) {
+            showSlide(n);
+        }
+
+        // Auto-advance slides every 5 seconds
+        setInterval(() => {
+            changeSlide(1);
+        }, 5000);
+    </script>
+</body>
+</html>
